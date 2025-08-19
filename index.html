@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario de Registro - Biblioteca Central</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head><body>
+    <div class="container">
+        <header>
+            <h1>Formulario de Registro de Miembros</h1>
+            <p>Únete a nuestra comunidad de lectores. Completa tus datos a continuación.</p>
+        </header>
+
+        <form action="#" method="post" id="library-form">
+
+            <fieldset>
+                <legend>Información Personal</legend>
+                <div class="form-group">
+                    <label for="nombre">Nombre Completo:</label>
+                    <input type="text" id="nombre" name="nombre" placeholder="Ej: Ana García" required>
+                </div>
+                <div class="form-group">
+                    <label for="fecha_nacimiento">Fecha de Nacimiento:</label>
+                    <input type="date" id="fecha_nacimiento" name="fecha_nacimiento" required>
+                </div>
+                <div class="form-group">
+                    <label for="direccion">Dirección Completa:</label>
+                    <textarea id="direccion" name="direccion" rows="3" placeholder="Calle, número, ciudad, código postal"></textarea>
+                </div>
+            </fieldset>
+
+            <fieldset>
+                <legend>Información de Contacto</legend>
+                <div class="form-group">
+                    <label for="email">Correo Electrónico:</label>
+                    <input type="email" id="email" name="email" placeholder="ejemplo@correo.com" required>
+                </div>
+                <div class="form-group">
+                    <label for="telefono">Teléfono (Opcional):</label>
+                    <input type="tel" id="telefono" name="telefono" placeholder="Ej: +34 123 456 789">
+                </div>
+            </fieldset>
+
+            <fieldset>
+                <legend>Detalles de la Membresía</legend>
+                <div class="form-group">
+                    <label for="tipo_membresia">Tipo de Membresía:</label>
+                    <select id="tipo_membresia" name="tipo_membresia">
+                        <option value="estandar">Estándar (Gratuita)</option>
+                        <option value="premium">Premium (Acceso a E-books)</option>
+                        <option value="infantil">Infantil (Menores de 12)</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label>Géneros Literarios de Interés:</label>
+                    <div class="checkbox-group">
+                        <input type="checkbox" id="ficcion" name="generos[]" value="ficcion">
+                        <label for="ficcion">Ficción</label>
+                        <input type="checkbox" id="misterio" name="generos[]" value="misterio">
+                        <label for="misterio">Misterio</label>
+                        <input type="checkbox" id="ciencia_ficcion" name="generos[]" value="ciencia_ficcion">
+                        <label for="ciencia_ficcion">Ciencia Ficción</label>
+                        <input type="checkbox" id="historia" name="generos[]" value="historia">
+                        <label for="historia">Historia</label>
+                    </div>
+                </div>
+            </fieldset>
+
+            <fieldset>
+                <legend>Términos y Condiciones</legend>
+                <div class="form-group terms">
+                     <input type="checkbox" id="terminos" name="terminos" required>
+                     <label for="terminos">Acepto los <a href="#" target="_blank">términos y condiciones</a> de la biblioteca.</label>
+                </div>
+            </fieldset>
+
+            <button type="submit">Crear Mi Cuenta</button>
+
+        </form>
+    </div>
+</body>
+</html>
